@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run single-image or CSV inference; no training, plotting or metrics."""
+"""Assess restoration hallucinations in a single image or a CSV image list."""
 import argparse
 import csv
 import json

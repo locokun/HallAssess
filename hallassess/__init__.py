@@ -1,4 +1,4 @@
-"""Inference-only release of the HallAssess multi-agent system."""
+"""HallAssess multi-agent system for microscopy restoration assessment."""
 __version__ = "1.0.0"
 
 
